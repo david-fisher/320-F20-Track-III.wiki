@@ -6,7 +6,7 @@ Role: Front-end Scenario Editor
 
 🚀Team Members🌏
 
-[Team Leader]: Enea Doti👻
+[Team Leader]: Enea Dodi👻
 
 [Secretary]: Herlin Rijo👻
 
