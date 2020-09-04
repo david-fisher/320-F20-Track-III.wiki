@@ -2,21 +2,23 @@ Welcome to the 320-F20-Track-III wiki!
 
 ~ (づ｡◕‿‿◕｡)づ Hello! We are Ghosts In The Shell....*:･ﾟ✧
 
-Role: Front-end Scenario Editor
+**Role:** Front-end Scenario Editor
 
-🚀Team Members🌏
+🚀**Team Members**🌏
 
-[Team Leader]: Enea Dodi👻
+**[Project Manager]:** Sean Powell👻
 
-[Secretary]: Herlin Rijo👻
+**[Team Leader]:** Enea Dodi👻
 
-[Customer Liaison]: Enoch Hsiao👻
+**[Secretary]:** Herlin Rijo👻
 
-[Integration Liaison]: Tyler Griffin👻
+**[Customer Liaison]:** Enoch Hsiao👻
 
-[Team Member]: Jaivardhan Singh👻
+**[Integration Liaison]:** Tyler Griffin👻
 
-[Team Member]: Benjamin Xu👻
+**[Team Member]:** Jaivardhan Singh👻
+
+**[Team Member]:** Benjamin Xu👻
 
 ＼（＾○＾）人（＾○＾）／
 
